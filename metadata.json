@@ -1,0 +1,6 @@
+{
+  "name": "حسابنا - Hsabna",
+  "description": "تطبيق حسابنا لتتبع المصاريف المشتركة والديون بين الأصدقاء الثلاثة بالدرهم المغربي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
